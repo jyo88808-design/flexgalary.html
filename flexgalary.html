@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dance World</title>
+  <link rel="stylesheet" href="flexgalary.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav>
+      <h1 class="logo">💃 Dance World</h1>
+      <ul class="nav-links">
+        <li><a href="#home" onclick="showSection('home')">Home</a></li>
+        <li><a href="#types" onclick="showSection('types')">Types of Dance</a></li>
+        <li><a href="#videos" onclick="showSection('videos')">Videos</a></li>
+        <li><a href="#contact" onclick="showSection('contact')">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home" class="hero active">
+    <div class="hero-text">
+      <h2>Dance is the Hidden Language of the Soul</h2>
+      <p>Explore classical, folk, and modern dance styles from around the world.</p>
+      <a href="#types" class="btn" onclick="showSection('types')">Discover Dances</a>
+    </div>
+    <div class="hero-image">
+      <img src="/media/bharathanatyam.jpg" alt="Dance Performance">
+    </div>
+  </section>
+
+  <!-- Types of Dance -->
+  <section id="types" class="dance-types">
+    <h2>Types of Dance</h2>
+    <div class="dance-grid">
+      <div class="dance-card">
+        <img src="/media/bharathanatyam2.jpg" alt="Bharatanatyam">
+        <h3>Bharatanatyam</h3>
+        <p>A classical Indian dance form known for its grace and storytelling.</p>
+      </div>
+      <div class="dance-card">
+        <img src="/media/Kathak.jpg" alt="Kathak">
+        <h3>Kathak</h3>
+        <p>Originating from North India, Kathak is famous for spins and footwork.</p>
+      </div>
+      <div class="dance-card">
+        <img src="/media/hip-hop.webp" alt="Hip Hop">
+        <h3>Hip Hop</h3>
+        <p>A modern street dance style full of energy and freestyle moves.</p>
+      </div>
+      <div class="dance-card">
+      <img src="/media/kuchipudi.jpg" alt="Kuchipudi">
+      <h3>Kuchipudi</h3>
+      <p>A classical dance from Andhra Pradesh, combining fast rhythms and dramatic storytelling.</p>
+    </div>
+    <div class="dance-card">
+      <img src="/media/OdissiDance.jpg" alt="Odissi">
+      <h3>Odissi</h3>
+      <p>One of the oldest Indian classical dances, known for graceful movements and sculpturesque poses.</p>
+    </div>
+    <div class="dance-card">
+      <img src="/media/ballet.webp" alt="Ballet">
+      <h3>Ballet</h3>
+      <p>A Western classical dance form emphasizing elegance, technique, and storytelling.</p>
+    </div>
+    <div class="dance-card">
+      <img src="/media/salsa.jpg" alt="Salsa">
+      <h3>Salsa</h3>
+      <p>A lively Latin dance style performed with a partner, full of rhythm and energy.</p>
+    </div>
+    </div>
+  </section>
+
+  <!-- Videos -->
+  <section id="videos" class="videos">
+    <h2>Dance Performances</h2>
+    <div class="video-grid">
+      <div class="video-card">
+        <video width="360" height="215" controls>
+          <source src="/media/Pranavalaya  Shyam Singha Roy  Classical  Dance Cover - Padma Shalini (240p, h264).mp4"type="video/mp4">
+        </video>
+        <p>Bharatanatyam Performance</p>
+      </div>
+      <div class="video-card">
+        <video width="360" height="215" controls>
+          <source src="/media/MAAMADURA ft. The Officials - Jigarthanda Double X  Ahinth Vijay  Raghava Lawrence  Santhosh N - Ahinth Vijay (720p, h264).mp4" type="video/mp4">
+        </video>
+        <p>Hip Hop Dance Show</p>
+      </div>
+      <div class="video-card">
+      <video width="360" height="215" controls>
+        <source src="/media/Kesariya  Bride & Groom Couple Dance Choreography  Brahmastra  Aks Fitness Studio - RK DANCE DESIGNER (720p, h264).mp4" type="video/mp4">
+      </video>
+      <p>Salsa Dance Performance</p>
+    </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@danceworld.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Dance World </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showSection(sectionId) {
+      // hide all sections
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      // show selected section
+      document.getElementById(sectionId).classList.add("active");
+    }
+  </script>
+</body>
+</html>
